@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Real Men Real Style Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar" aria-label="Dashboard navigation">
+        <div class="brand">
+          <div class="brand-mark">RM</div>
+          <div>
+            <p class="eyebrow">Real Men</p>
+            <h1>Real Style</h1>
+          </div>
+        </div>
+
+        <nav class="nav-list" aria-label="Primary">
+          <a class="active" href="#overview">Overview</a>
+          <a href="#revenue">Revenue</a>
+          <a href="#businesses">Businesses</a>
+          <a href="#team">People</a>
+          <a href="#holidays">Holidays</a>
+        </nav>
+
+        <section class="side-panel" aria-label="Monthly target">
+          <p class="label">April target</p>
+          <strong>$724K</strong>
+          <div class="progress">
+            <span style="width: 86%"></span>
+          </div>
+          <p class="muted">86% booked with 4 sales days left</p>
+        </section>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Executive mock dashboard</p>
+            <h2>RMRS Growth Command</h2>
+          </div>
+          <div class="top-actions">
+            <button class="icon-btn" type="button" aria-label="Refresh dashboard" title="Refresh dashboard">
+              <span aria-hidden="true">R</span>
+            </button>
+            <button class="primary-btn" type="button">Export Snapshot</button>
+          </div>
+        </header>
+
+        <section class="kpi-grid" id="overview" aria-label="Key metrics">
+          <article class="metric accent-gold">
+            <p class="label">Total revenue</p>
+            <strong>$684,920</strong>
+            <span class="delta positive">+18.4% MoM</span>
+          </article>
+          <article class="metric accent-cyan">
+            <p class="label">Active working people</p>
+            <strong>47</strong>
+            <span class="delta positive">12 contractors live</span>
+          </article>
+          <article class="metric accent-green">
+            <p class="label">Website revenue</p>
+            <strong>$189,430</strong>
+            <span class="delta positive">4.8% conversion</span>
+          </article>
+          <article class="metric accent-red">
+            <p class="label">Upcoming holidays</p>
+            <strong>5</strong>
+            <span class="delta neutral">next: Memorial Day</span>
+          </article>
+        </section>
+
+        <section class="main-grid">
+          <article class="panel wide" id="revenue">
+            <div class="panel-header">
+              <div>
+                <p class="label">Revenue mix</p>
+                <h3>Channel performance</h3>
+              </div>
+              <div class="segmented" role="group" aria-label="Time range">
+                <button class="selected" type="button">30D</button>
+                <button type="button">90D</button>
+                <button type="button">YTD</button>
+              </div>
+            </div>
+            <canvas id="revenueChart" width="920" height="330" aria-label="Revenue by channel chart"></canvas>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <p class="label">Private metric</p>
+                <h3>Masterminds</h3>
+              </div>
+              <button class="ghost-btn" id="revealMastermind" type="button">Show</button>
+            </div>
+            <div class="secret-block" id="mastermindValue">
+              <span class="lock-line"></span>
+              <span class="lock-line short"></span>
+              <p>Click show to reveal revenue</p>
+            </div>
+          </article>
+
+          <article class="panel">
+            <p class="label">Mission Fragrances</p>
+            <h3>$96,280</h3>
+            <div class="mini-bars" aria-hidden="true">
+              <span style="height: 42%"></span>
+              <span style="height: 69%"></span>
+              <span style="height: 58%"></span>
+              <span style="height: 88%"></span>
+              <span style="height: 76%"></span>
+              <span style="height: 94%"></span>
+            </div>
+            <p class="muted">Best bundle: Signature 3-pack, 31% of fragrance sales</p>
+          </article>
+
+          <article class="panel businesses" id="businesses">
+            <div class="panel-header">
+              <div>
+                <p class="label">Business units</p>
+                <h3>Operating lines</h3>
+              </div>
+              <span class="status-dot">Live</span>
+            </div>
+            <div class="table">
+              <div class="table-row table-head">
+                <span>Unit</span>
+                <span>Revenue</span>
+                <span>Margin</span>
+                <span>Status</span>
+              </div>
+              <div class="table-row">
+                <span>Website</span>
+                <strong>$189.4K</strong>
+                <span>62%</span>
+                <span class="pill green">Scaling</span>
+              </div>
+              <div class="table-row">
+                <span>Style System Course</span>
+                <strong>$142.6K</strong>
+                <span>78%</span>
+                <span class="pill amber">Promo</span>
+              </div>
+              <div class="table-row">
+                <span>YouTube Channel</span>
+                <strong>$71.8K</strong>
+                <span>54%</span>
+                <span class="pill blue">Steady</span>
+              </div>
+              <div class="table-row">
+                <span>Mission Fragrances</span>
+                <strong>$96.3K</strong>
+                <span>49%</span>
+                <span class="pill green">Hot</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel">
+            <p class="label">Style System Course</p>
+            <h3>$142,610</h3>
+            <div class="radial" style="--value: 73">
+              <span>73%</span>
+            </div>
+            <p class="muted">Cohort fill rate against monthly seat plan</p>
+          </article>
+
+          <article class="panel">
+            <p class="label">YouTube Channel</p>
+            <h3>$71,840</h3>
+            <div class="split-stat">
+              <span>8.4M views</span>
+              <span>$8.55 RPM</span>
+            </div>
+            <p class="muted">Sponsored inventory sold through week 3</p>
+          </article>
+
+          <article class="panel team-panel" id="team">
+            <div class="panel-header">
+              <div>
+                <p class="label">People</p>
+                <h3>Working today</h3>
+              </div>
+              <strong>47 active</strong>
+            </div>
+            <div class="people-map" aria-label="Active teams">
+              <span class="node editorial">Editorial 9</span>
+              <span class="node video">Video 11</span>
+              <span class="node commerce">Commerce 8</span>
+              <span class="node ops">Ops 6</span>
+              <span class="node support">Support 13</span>
+            </div>
+          </article>
+
+          <article class="panel holidays" id="holidays">
+            <div class="panel-header">
+              <div>
+                <p class="label">Calendar risk</p>
+                <h3>Upcoming holidays</h3>
+              </div>
+              <span class="pill amber">US focus</span>
+            </div>
+            <ul class="holiday-list">
+              <li><span>Memorial Day</span><strong>May 25</strong></li>
+              <li><span>Father's Day</span><strong>Jun 21</strong></li>
+              <li><span>Independence Day</span><strong>Jul 4</strong></li>
+              <li><span>Labor Day</span><strong>Sep 7</strong></li>
+              <li><span>Veterans Day</span><strong>Nov 11</strong></li>
+            </ul>
+          </article>
+
+          <article class="panel misc-panel">
+            <div class="panel-header">
+              <div>
+                <p class="label">Misc signals</p>
+                <h3>Operator notes</h3>
+              </div>
+              <span class="status-dot warm">Watch</span>
+            </div>
+            <div class="signal-grid">
+              <div><span>Email list</span><strong>612K</strong></div>
+              <div><span>Returns</span><strong>2.1%</strong></div>
+              <div><span>Course NPS</span><strong>64</strong></div>
+              <div><span>Ad CAC</span><strong>$31</strong></div>
+              <div><span>Inventory days</span><strong>38</strong></div>
+              <div><span>Open tickets</span><strong>126</strong></div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
